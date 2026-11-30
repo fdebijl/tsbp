@@ -11,7 +11,7 @@
 		"@eslint/js": "10.0.1",
 		"@fdebijl/eslint-config": "2.1.0",
 		"@fdebijl/tsconfig": "1.2.2",
-		"@inquirer/prompts": "8.7.5",
+		"@inquirer/prompts": "8.8.0",
 		"@types/node": "26.6.6",
 		"chalk": "6.0.1",
 		"eslint": "10.15.0",
