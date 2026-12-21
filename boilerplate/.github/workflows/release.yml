@@ -34,7 +34,7 @@ jobs:
       # tsbp:end pm:pnpm
       # Dependency caching stays off in this workflow to rule out cache poisoning of a job holding release credentials
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           package-manager-cache: false
@@ -57,7 +57,7 @@ jobs:
         id: revision
         run: echo "version=$(git describe --tags --always)" >> "$GITHUB_OUTPUT"
       - name: Create Sentry release
-        uses: getsentry/action-release@d55c8c3b7375607e972b710f12926b676d89d7d2 # v3.8.0
+        uses: getsentry/action-release@2e505a70ff06dac263413242aa3617fec90134e5 # v3.9.1
         env:
           SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
           SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
